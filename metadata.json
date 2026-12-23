@@ -1,0 +1,6 @@
+{
+  "name": "Finance",
+  "description": "Manage lends, borrowed loans, monthly spends, repayments, reminders, and financial reports across desktop and mobile.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
